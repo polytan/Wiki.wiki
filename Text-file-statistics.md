@@ -17,3 +17,8 @@ cat <text file> | fold -w1 | sort | uniq -c | sort -k1
 # utf-8 version
 cat <text file> | sed 's/\(.\)/\1\n/g' | sort | uniq -c | sort -k1
 ```
+
+### * Merge each two lines into one
+```bash
+cat file | paste -d '\t' - -
+```
